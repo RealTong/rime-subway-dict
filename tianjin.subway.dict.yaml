@@ -3,7 +3,7 @@
 #
 ---
 name: tianjin.subway
-version: "2026.08.10"
+version: "2026.11.30"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -30,6 +30,7 @@ use_preset_vocabulary: true
 昌凌路	chang ling lu	1
 陈塘	chen tang	1
 陈塘庄	chen tang zhuang	1
+成都道	cheng du dao	1
 成林道	cheng lin dao	1
 春海路	chun hai lu	1
 翠阜新村	cui fu xin cun	1
@@ -55,6 +56,7 @@ use_preset_vocabulary: true
 方山道	fang shan dao	1
 丰产河	feng chan he	1
 福安大街	fu an da jie	1
+福姜路	fu jiang lu	1
 复兴路	fu xing lu	1
 复兴门	fu xing men	1
 钢管公司	gang guan gong si	1
@@ -107,8 +109,10 @@ use_preset_vocabulary: true
 精武	jing wu	1
 军粮城	jun liang cheng	1
 空港经济区	kong gang jing ji qu	1
+兰坪路	lan ping lu	1
 郎园	lang yuan	1
 崂山道	lao shan dao	1
+乐山道	le shan dao	1
 乐园道	le yuan dao	1
 丽江道	li jiang dao	1
 李楼	li lou	1
@@ -124,8 +128,11 @@ use_preset_vocabulary: true
 芦北路	lu bei lu	1
 渌水道	lu shui dao	1
 绿创园	lv chuang yuan	1
+绿水公园	lv shui gong yuan	1
+马场道	ma chang dao	1
 玛钢厂	ma gang chang	1
 梅江道	mei jiang dao	1
+梅江道东	mei jiang dao dong	1
 梅江公园	mei jiang gong yuan	1
 梅江会展中心	mei jiang hui zhan zhong xin	1
 梅江会展中心南	mei jiang hui zhan zhong xin nan	1
@@ -134,15 +141,18 @@ use_preset_vocabulary: true
 民权门	min quan men	1
 南仓	nan cang	1
 南翠屏	nan cui ping	1
+南丰路	nan feng lu	1
 南何庄	nan he zhuang	1
 南开大学八里台	nan kai da xue ba li tai	1
 南开大学津南校区	nan kai da xue jin nan xiao qu	1
 南楼	nan lou	1
+南泥湾路	nan ni wan lu	1
 南孙庄	nan sun zhuang	1
 南站	nan zhan	1
 南珠桥	nan zhu qiao	1
 内江路	nei jiang lu	1
 勤俭道	qin jian dao	1
+人民公园	ren min gong yuan	1
 人民医院	ren min yi yuan	1
 软件园	ruan jian yuan	1
 瑞景新苑	rui jing xin yuan	1
@@ -196,6 +206,7 @@ use_preset_vocabulary: true
 下瓦房	xia wa fang	1
 咸水沽西	xian shui gu xi	1
 咸阳路	xian yang lu	1
+湘江道	xiang jiang dao	1
 香山道	xiang shan dao	1
 小白楼	xiao bai lou	1
 小淀	xiao dian	1
@@ -218,6 +229,7 @@ use_preset_vocabulary: true
 宜宾道	yi bin dao	1
 医大二院	yi da er yuan	1
 一号桥	yi hao qiao	1
+沂山路	yi shan lu	1
 宜兴埠	yi xing bu	1
 宜兴埠北	yi xing bu bei	1
 一中心医院	yi zhong xin yi yuan	1
@@ -234,11 +246,13 @@ use_preset_vocabulary: true
 寨上	zhai shang	1
 张道口	zhang dao kou	1
 张贵庄	zhang gui zhuang	1
+长泰河东	zhang tai he dong	1
 张兴庄	zhang xing zhuang	1
 招远路	zhao yuan lu	1
 志成路	zhi cheng lu	1
 直沽	zhi gu	1
 职业大学	zhi ye da xue	1
+中北	zhong bei	1
 肿瘤医院	zhong liu yi yuan	1
 中山路	zhong shan lu	1
 中山门	zhong shan men	1

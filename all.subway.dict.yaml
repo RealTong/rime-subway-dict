@@ -3,7 +3,7 @@
 #
 ---
 name: all.subway
-version: "2026.11.16"
+version: "2026.11.30"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -92,7 +92,6 @@ use_preset_vocabulary: true
 巴山	ba shan	1
 扒山(滨海学院)	ba shan bin hai xue yuan	1
 坝头	ba tou	1
-坝堰(机场)	ba yan ji chang	1
 八一馆	ba yi guan	1
 八一广场	ba yi guang chang	1
 八一立交桥	ba yi li jiao qiao	1
@@ -145,6 +144,7 @@ use_preset_vocabulary: true
 白水坝	bai shui ba	1
 柏水场	bai shui chang	1
 百水桥	bai shui qiao	1
+白塔	bai ta	1
 白塔河路	bai ta he lu	1
 白塔西	bai ta xi	1
 百泰路	bai tai lu	1
@@ -165,6 +165,7 @@ use_preset_vocabulary: true
 板泾	ban jing	1
 半坡	ban po	1
 板桥	ban qiao	1
+板桥·梅山钢铁	ban qiao mei shan gang tie	1
 板桥南	ban qiao nan	1
 半山	ban shan	1
 坂尚	ban shang	1
@@ -553,6 +554,7 @@ use_preset_vocabulary: true
 城场	cheng chang	1
 城东南路	cheng dong nan lu	1
 成都大学	cheng du da xue	1
+成都道	cheng du dao	1
 成都东客站	cheng du dong ke zhan	1
 成都西站	cheng du xi zhan	1
 成都行政学院	cheng du xing zheng xue yuan	1
@@ -1266,6 +1268,7 @@ use_preset_vocabulary: true
 福惠大道	fu hui da dao	1
 福建路	fu jian lu	1
 福建园	fu jian yuan	1
+福姜路	fu jiang lu	1
 富锦路	fu jin lu	1
 府君庙	fu jun miao	1
 福坑	fu keng	1
@@ -2839,6 +2842,7 @@ use_preset_vocabulary: true
 蓝家店	lan jia dian	1
 兰家沟	lan jia gou	1
 拦江路	lan jiang lu	1
+兰坪路	lan ping lu	1
 兰桡湖公园	lan rao hu gong yuan	1
 蓝色硅谷	lan se gui gu	1
 澜石	lan shi	1
@@ -2876,6 +2880,7 @@ use_preset_vocabulary: true
 乐嘉路	le jia lu	1
 乐平	le ping	1
 乐桥	le qiao	1
+乐山道	le shan dao	1
 乐乡	le xiang	1
 乐秀路	le xiu lu	1
 乐园道	le yuan dao	1
@@ -3284,6 +3289,7 @@ use_preset_vocabulary: true
 绿创园	lv chuang yuan	1
 吕厝	lv cuo	1
 绿岛湖	lv dao hu	1
+绿水公园	lv shui gong yuan	1
 旅顺	lv shun	1
 旅顺新港	lv shun xin gang	1
 绿汀路	lv ting lu	1
@@ -3297,6 +3303,7 @@ use_preset_vocabulary: true
 马贝	ma bei	1
 马厂	ma chang	1
 马厂坝	ma chang ba	1
+马场道	ma chang dao	1
 马超西路	ma chao xi lu	1
 马池	ma chi	1
 麻村	ma cun	1
@@ -3362,6 +3369,7 @@ use_preset_vocabulary: true
 玫瑰中国城	mei gui zhong guo cheng	1
 梅花园	mei hua yuan	1
 梅江道	mei jiang dao	1
+梅江道东	mei jiang dao dong	1
 梅江公园	mei jiang gong yuan	1
 梅江会展中心	mei jiang hui zhan zhong xin	1
 梅江会展中心南	mei jiang hui zhan zhong xin nan	1
@@ -3501,6 +3509,7 @@ use_preset_vocabulary: true
 南法信	nan fa xin	1
 南方泉	nan fang quan	1
 南峰	nan feng	1
+南丰路	nan feng lu	1
 南岗	nan gang	1
 南港	nan gang	1
 南岗刘	nan gang liu	1
@@ -3558,6 +3567,7 @@ use_preset_vocabulary: true
 南门兜	nan men dou	1
 南门口	nan men kou	1
 南内环	nan nei huan	1
+南泥湾路	nan ni wan lu	1
 南宁剧场	nan ning ju chang	1
 南坪	nan ping	1
 南屏	nan ping	1
@@ -3632,7 +3642,7 @@ use_preset_vocabulary: true
 内湖	nei hu	1
 内江路	nei jiang lu	1
 内茂	nei mao	1
-内蒙古博物院	nei meng gu bo wu yuan	1
+内蒙古大剧院	nei meng gu da ju yuan	1
 内蒙古体育馆	nei meng gu ti yu guan	1
 内蒙古展览馆	nei meng gu zhan lan guan	1
 内惟艺术中心	nei wei yi shu zhong xin	1
@@ -5500,6 +5510,7 @@ R12后驿	r12 hou yi	1
 香湖湾(黄邓)	xiang hu wan huang deng	1
 香积寺	xiang ji si	1
 向家岗	xiang jia gang	1
+湘江道	xiang jiang dao	1
 湘江路	xiang jiang lu	1
 香江路	xiang jiang lu	1
 湘江新城	xiang jiang xin cheng	1
@@ -6018,6 +6029,7 @@ R12后驿	r12 hou yi	1
 义蓬	yi peng	1
 一品天下	yi pin tian xia	1
 宜山路	yi shan lu	1
+沂山路	yi shan lu	1
 宜盛街	yi sheng jie	1
 逸盛路	yi sheng lu	1
 一师范西校区	yi shi fan xi xiao qu	1
@@ -6327,6 +6339,7 @@ R12后驿	r12 hou yi	1
 张士	zhang shi	1
 张墅	zhang shu	1
 张苏滩	zhang su tan	1
+长泰河东	zhang tai he dong	1
 张洼	zhang wa	1
 张兴庄	zhang xing zhuang	1
 长影旧址博物馆	zhang ying jiu zhi bo wu guan	1
@@ -6426,6 +6439,7 @@ R12后驿	r12 hou yi	1
 知音	zhi yin	1
 中坝	zhong ba	1
 中堡	zhong bao	1
+中北	zhong bei	1
 中曹司	zhong cao si	1
 中长街	zhong chang jie	1
 中春路	zhong chun lu	1

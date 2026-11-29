@@ -3,14 +3,14 @@
 #
 ---
 name: huhehaote.subway
-version: "2026.06.16"
+version: "2026.11.30"
 sort: by_weight
 use_preset_vocabulary: true
 ...
 
 阿尔山路	a er shan lu	1
-坝堰(机场)	ba yan ji chang	1
 百合路	bai he lu	1
+白塔	bai ta	1
 白塔西	bai ta xi	1
 北山公园	bei shan gong yuan	1
 成吉思汗公园	cheng ji si han gong yuan	1
@@ -29,7 +29,7 @@ use_preset_vocabulary: true
 孔家营	kong jia ying	1
 喇嘛营	la ma ying	1
 内大南校区	nei da nan xiao qu	1
-内蒙古博物院	nei meng gu bo wu yuan	1
+内蒙古大剧院	nei meng gu da ju yuan	1
 内蒙古体育馆	nei meng gu ti yu guan	1
 内蒙古展览馆	nei meng gu zhan lan guan	1
 诺和木勒	nuo he mu lei	1

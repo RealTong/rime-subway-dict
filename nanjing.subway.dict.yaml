@@ -3,7 +3,7 @@
 #
 ---
 name: nanjing.subway
-version: "2026.10.05"
+version: "2026.11.30"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -16,7 +16,7 @@ use_preset_vocabulary: true
 八卦洲大桥南	ba gua zhou da qiao nan	1
 百家湖	bai jia hu	1
 百水桥	bai shui qiao	1
-板桥	ban qiao	1
+板桥·梅山钢铁	ban qiao mei shan gang tie	1
 板桥南	ban qiao nan	1
 草场门	cao chang men	1
 常府街	chang fu jie	1
