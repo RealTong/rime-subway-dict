@@ -3,7 +3,7 @@
 #
 ---
 name: fuzhou.subway
-version: "2026.06.16"
+version: "2026.12.07"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -81,18 +81,22 @@ use_preset_vocabulary: true
 三角池	san jiao chi	1
 沙堤	sha di	1
 沙京	sha jing	1
+沙尾	sha wei	1
 上街	shang jie	1
 上藤	shang teng	1
 上洋	shang yang	1
 省立医院	sheng li yi yuan	1
+十八孔闸	shi ba kong zha	1
 十洋	shi yang	1
 首占	shou zhan	1
 树兜	shu dou	1
 水部	shui bu	1
 苏洋	su yang	1
 台屿	tai yu	1
+万沙·三中滨海	wan sha san zhong bin hai	1
 万寿	wan shou	1
 文岭	wen ling	1
+文武砂·国际学校	wen wu sha guo ji xue xiao	1
 吴航	wu hang	1
 五里亭	wu li ting	1
 吴山	wu shan	1

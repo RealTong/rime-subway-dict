@@ -3,7 +3,7 @@
 #
 ---
 name: all.subway
-version: "2026.11.30"
+version: "2026.12.07"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -4352,6 +4352,7 @@ R12后驿	r12 hou yi	1
 省中医院	sheng zhong yi yuan	1
 省中医院西区	sheng zhong yi yuan xi qu	1
 盛庄	sheng zhuang	1
+十八孔闸	shi ba kong zha	1
 十八里店	shi ba li dian	1
 十八里河	shi ba li he	1
 石板哨	shi ban shao	1
@@ -5058,6 +5059,7 @@ R12后驿	r12 hou yi	1
 万顷沙	wan qing sha	1
 万泉河桥	wan quan he qiao	1
 湾厦	wan sha	1
+万沙·三中滨海	wan sha san zhong bin hai	1
 万山道	wan shan dao	1
 万盛	wan sheng	1
 万盛东	wan sheng dong	1
@@ -5188,6 +5190,7 @@ R12后驿	r12 hou yi	1
 汶水路	wen shui lu	1
 文体中心	wen ti zhong xin	1
 文翁石室	wen weng shi shi	1
+文武砂·国际学校	wen wu sha guo ji xue xiao	1
 文武圣殿	wen wu sheng dian	1
 文溪路	wen xi lu	1
 文新	wen xin	1

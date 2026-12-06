@@ -3,7 +3,7 @@
 Rime Subway Dictionary generates custom Rime dictionaries for subway station names.
 
 <!-- generated:start -->
-Last updated: 2026.11.30
+Last updated: 2026.12.07
 
 Supported cities and regions: 58
 
