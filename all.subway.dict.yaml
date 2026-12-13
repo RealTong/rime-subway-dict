@@ -3,7 +3,7 @@
 #
 ---
 name: all.subway
-version: "2026.12.07"
+version: "2026.12.14"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -1979,6 +1979,7 @@ use_preset_vocabulary: true
 后卫寨	hou wei zhai	1
 后溪	hou xi	1
 后盐	hou yan	1
+后驿	hou yi	1
 后屿	hou yu	1
 湖贝	hu bei	1
 湖北大学	hu bei da xue	1
@@ -2123,6 +2124,7 @@ use_preset_vocabulary: true
 花照壁北	hua zhao bi bei	1
 华中科技大学	hua zhong ke ji da xue	1
 华中南路	hua zhong nan lu	1
+华庄	hua zhuang	1
 花庄	hua zhuang	1
 槐安桥	huai an qiao	1
 怀德	huai de	1
@@ -2469,6 +2471,7 @@ use_preset_vocabulary: true
 交通大学	jiao tong da xue	1
 交通大学·兴庆宫	jiao tong da xue xing qing gong	1
 交通学院	jiao tong xue yuan	1
+交响音乐厅	jiao xiang yin yue ting	1
 滘心	jiao xin	1
 胶州北站	jiao zhou bei zhan	1
 交子大道	jiao zi da dao	1
@@ -4023,7 +4026,6 @@ use_preset_vocabulary: true
 群力	qun li	1
 群力第五大道	qun li di wu da dao	1
 群力·鼓楼医院南部院区	qun li gu lou yi yuan nan bu yuan qu	1
-R12后驿	r12 hou yi	1
 冉家坝	ran jia ba	1
 饶乐府	rao yue fu	1
 惹云桥	re yun qiao	1
@@ -4062,6 +4064,7 @@ R12后驿	r12 hou yi	1
 瑞安街东	rui an jie dong	1
 芮祠	rui ci	1
 瑞金路	rui jin lu	1
+瑞景道	rui jing dao	1
 瑞景新苑	rui jing xin yuan	1
 洒金桥	sa jin qiao	1
 赛达路	sai da lu	1
@@ -5412,6 +5415,7 @@ R12后驿	r12 hou yi	1
 西沙路	xi sha lu	1
 西山公园	xi shan gong yuan	1
 西善桥	xi shan qiao	1
+锡士路	xi shi lu	1
 西四	xi si	1
 西铁营	xi tie ying	1
 溪头	xi tou	1

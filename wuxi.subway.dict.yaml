@@ -3,7 +3,7 @@
 #
 ---
 name: wuxi.subway
-version: "2026.06.16"
+version: "2026.12.14"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -27,6 +27,7 @@ use_preset_vocabulary: true
 广益	guang yi	1
 河埒口	he lie kou	1
 华清大桥	hua qing da qiao	1
+华庄	hua zhuang	1
 黄山路	huang shan lu	1
 黄巷	huang xiang	1
 惠山古镇	hui shan gu zhen	1
@@ -34,6 +35,7 @@ use_preset_vocabulary: true
 江阴高铁站	jiang yin gao tie zhan	1
 江阴外滩	jiang yin wai tan	1
 江阴中医院	jiang yin zhong yi yuan	1
+交响音乐厅	jiao xiang yin yue ting	1
 金匮公园	jin kui gong yuan	1
 靖海	jing hai	1
 九里河公园	jiu li he gong yuan	1
@@ -56,6 +58,7 @@ use_preset_vocabulary: true
 青阳	qing yang	1
 人民医院	ren min yi yuan	1
 荣巷	rong xiang	1
+瑞景道	rui jing dao	1
 三阳广场	san yang guang chang	1
 上马墩	shang ma dun	1
 盛岸	sheng an	1
@@ -80,10 +83,12 @@ use_preset_vocabulary: true
 无锡火车站	wu xi huo che zhan	1
 无锡新区站	wu xi xin qu zhan	1
 锡北运河	xi bei yun he	1
+锡士路	xi shi lu	1
 西园弄	xi yuan nong	1
 西漳	xi zhang	1
 夏家边	xia jia bian	1
 小桃源	xiao tao yuan	1
+新安	xin an	1
 新光路	xin guang lu	1
 叙丰	xu feng	1
 雪浪	xue lang	1

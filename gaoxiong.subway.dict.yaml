@@ -3,7 +3,7 @@
 #
 ---
 name: gaoxiong.subway
-version: "2026.06.16"
+version: "2026.12.14"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -32,6 +32,7 @@ use_preset_vocabulary: true
 光荣码头	guang rong ma tou	1
 哈玛星	ha ma xing	1
 后劲	hou jin	1
+后驿	hou yi	1
 机厂	ji chang	1
 经贸园区	jing mao yuan qu	1
 巨蛋	ju dan	1
@@ -59,7 +60,6 @@ use_preset_vocabulary: true
 桥头火车站	qiao tou huo che zhan	1
 桥头糖厂	qiao tou tang chang	1
 青埔	qing pu	1
-R12后驿	r12 hou yi	1
 软件园区	ruan jian yuan qu	1
 三多商圈	san duo shang quan	1
 圣功医院	sheng gong yi yuan	1
